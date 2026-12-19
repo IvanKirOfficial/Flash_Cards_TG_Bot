@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.txt
+!flashcards/
+!flashcards/*.py
+!migrations/
+!migrations/*.py
+!migrations/versions/
+!migrations/versions/*.py
+**/__pycache__/
